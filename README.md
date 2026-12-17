@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/devarshdandale12/LeetCode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/devarshdandale12/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/devarshdandale12/LeetCode/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/devarshdandale12/LeetCode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/devarshdandale12/LeetCode/tree/master/0704-binary-search) |
@@ -40,4 +41,12 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/devarshdandale12/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/devarshdandale12/LeetCode/tree/master/0009-palindrome-number) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/devarshdandale12/LeetCode/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/devarshdandale12/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
