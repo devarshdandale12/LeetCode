@@ -6,11 +6,12 @@ class Solution {
 
         for(int i = 0; i < prices.length; i++){
 
-            if(prices[i] < minPrice){
-                minPrice = prices[i];
+            int price = prices[i];
+            if(price < minPrice){
+                minPrice = price;
             }
 
-            int profit = prices[i] - minPrice;
+            int profit = price - minPrice;
 
             if(profit > maxProfit){
                 maxProfit = profit;
