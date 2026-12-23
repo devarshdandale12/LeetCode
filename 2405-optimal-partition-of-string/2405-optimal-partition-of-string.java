@@ -5,14 +5,13 @@ class Solution {
         int count = 1;
 
         for(int i = 0; i < s.length(); i++){
-            char ch = s.charAt(i);
 
-            if(set.contains(ch)){
+            if(set.contains(s.charAt(i))){
                 count++;
                 set.clear();
             }
 
-            set.add(ch);
+            set.add(s.charAt(i));
         }
         return count;
         
