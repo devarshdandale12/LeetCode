@@ -7,8 +7,8 @@ class Solution {
             String odd = expand(s, i, i);
             String even = expand(s, i, i+1);
 
-            if(expand(s,i,i).length() > longest.length()){
-                longest = expand(s,i,i);
+            if(odd.length() > longest.length()){
+                longest = odd;
             }
             if(even.length() > longest.length()){
                 longest = even;
