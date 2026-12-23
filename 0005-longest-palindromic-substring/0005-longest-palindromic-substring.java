@@ -3,30 +3,27 @@ class Solution {
 
         String longest = "";
 
-        for(int start = 0; start < s.length(); start++){
-            for(int end = start+1; end <= s.length(); end++){
-                
-                String part = s.substring(start,end);
+        for(int i = 0; i < s.length(); i++){
+            String odd = expand(s, i, i);
+            String even = expand(s, i, i+1);
 
-                if(part.length() > longest.length() && isPalindrome(part)){
-                    longest = part;
-                }
+            if(odd.length() > longest.length()){
+                longest = odd;
+            }
+            if(even.length() > longest.length()){
+                longest = even;
             }
         }
         return longest;
-        
+
+    
     }
 
-    private boolean isPalindrome(String str){
-            int left = 0;
-            int right = str.length() - 1;
-            while(left < right){
-                if(str.charAt(left) != str.charAt(right)){
-                    return false;
-                }
-                left++;
-                right--;
-            }
-            return true;
+    private String expand(String str, int left, int right){
+        while(left >= 0 && right < str.length() && str.charAt(left) == str.charAt(right)){
+            left--;
+            right++;
+        }
+        return str.substring(left + 1, right);
     }
 }
