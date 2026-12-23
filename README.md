@@ -22,6 +22,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/devarshdandale12/LeetCode/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/devarshdandale12/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/devarshdandale12/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
@@ -58,6 +59,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/devarshdandale12/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/devarshdandale12/LeetCode/tree/master/0014-longest-common-prefix) |
 ## Trie
 |  |
@@ -92,4 +94,8 @@
 | ------- |
 | [0169-majority-element](https://github.com/devarshdandale12/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/devarshdandale12/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
