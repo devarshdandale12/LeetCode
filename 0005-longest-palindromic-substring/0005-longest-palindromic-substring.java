@@ -1,29 +1,28 @@
 class Solution {
     public String longestPalindrome(String s) {
-        String longest = "";
+        int start = 0;
+        int maxLength = 0;
 
         for (int i = 0; i < s.length(); i++) {
-            String odd = expand(s, i, i);       // one-character center
-            String even = expand(s, i, i + 1);  // two-character center
+            int odd = expand(s, i, i);
+            int even = expand(s, i, i + 1);
+            int length = Math.max(odd, even);
 
-            if (odd.length() > longest.length()) {
-                longest = odd;
-            }
-            if (even.length() > longest.length()) {
-                longest = even;
+            if (length > maxLength) {
+                maxLength = length;
+                start = i - (length - 1) / 2;
             }
         }
 
-        return longest;
+        return s.substring(start, start + maxLength);
     }
 
-    private String expand(String s, int left, int right) {
+    private int expand(String s, int left, int right) {
         while (left >= 0 && right < s.length()
                 && s.charAt(left) == s.charAt(right)) {
             left--;
             right++;
         }
-        // left and right are now one step outside the palindrome
-        return s.substring(left + 1, right);
+        return right - left - 1; // length of the palindrome
     }
 }
