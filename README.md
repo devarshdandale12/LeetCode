@@ -23,6 +23,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/devarshdandale12/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/devarshdandale12/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/devarshdandale12/LeetCode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/devarshdandale12/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
@@ -57,12 +58,14 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/devarshdandale12/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/devarshdandale12/LeetCode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/devarshdandale12/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/devarshdandale12/LeetCode/tree/master/0066-plus-one) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/devarshdandale12/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/devarshdandale12/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/devarshdandale12/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/devarshdandale12/LeetCode/tree/master/0014-longest-common-prefix) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 ## Trie
