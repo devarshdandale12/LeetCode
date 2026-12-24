@@ -15,10 +15,9 @@ class Solution {
 
         for(int i = 0; i < values.length; i++){
 
-            int a = values[i];
-            while(num >= a){
+            while(num >= values[i]){
                 result.append(symbols[i]);
-                num = num - a;
+                num = num - values[i];
             }
         }
         return result.toString();
