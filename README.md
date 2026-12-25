@@ -40,6 +40,7 @@
 | [0005-longest-palindromic-substring](https://github.com/devarshdandale12/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/devarshdandale12/LeetCode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/devarshdandale12/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/devarshdandale12/LeetCode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/devarshdandale12/LeetCode/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
@@ -73,6 +74,7 @@
 | [0013-roman-to-integer](https://github.com/devarshdandale12/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/devarshdandale12/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/devarshdandale12/LeetCode/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/devarshdandale12/LeetCode/tree/master/0125-valid-palindrome) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 ## Trie
