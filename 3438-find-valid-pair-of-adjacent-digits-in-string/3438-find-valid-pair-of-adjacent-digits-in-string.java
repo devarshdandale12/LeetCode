@@ -3,10 +3,9 @@ class Solution {
 
         int[] freq = new int[10];
 
-        for(int i = 0; i < s.length(); i++){
-            int digit = s.charAt(i) - '0';
-            freq[digit]++;
-        }
+        for(char ch : s.toCharArray()){
+            freq[ch - '0']++;        //ch - '0' converts character into integer 
+       }
 
         for(int i = 0; i < s.length() - 1; i++){
             int first = s.charAt(i) - '0';
