@@ -6,10 +6,12 @@ class Solution {
         int right = chars.length-1;
 
         while(left<right){
-            if(!isVowel(chars[left])){
+            char leftChar = chars[left];
+            char rightChar = chars[right];
+            if(!isVowel(leftChar)){
                 left++;
             }
-            else if(!isVowel(chars[right])){
+            else if(!isVowel(rightChar)){
                 right--;
             }
             else{
