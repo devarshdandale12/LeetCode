@@ -19,6 +19,7 @@
 | [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/devarshdandale12/LeetCode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/devarshdandale12/LeetCode/tree/master/0704-binary-search) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
@@ -37,6 +38,7 @@
 | [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/devarshdandale12/LeetCode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -46,6 +48,7 @@
 | [0035-search-insert-position](https://github.com/devarshdandale12/LeetCode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/devarshdandale12/LeetCode/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -58,6 +61,7 @@
 | [0344-reverse-string](https://github.com/devarshdandale12/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
 ## Linked List
@@ -117,6 +121,7 @@
 | [0242-valid-anagram](https://github.com/devarshdandale12/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
