@@ -28,7 +28,6 @@ class Solution {
         List<List<Integer>> ans = new ArrayList<>();
         ans.add(list1);
         ans.add(list2);
-        
         return ans;
     }
 }
