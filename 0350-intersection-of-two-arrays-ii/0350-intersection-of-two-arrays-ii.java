@@ -9,14 +9,12 @@ class Solution {
         int i = 0;
         int j = 0;
         while(i < nums1.length && j < nums2.length){
-            int num1 = nums1[i];
-            int num2 = nums2[j];
-            if(num1 == num2){
-                result.add(num1);
+            if(nums1[i] == nums2[j]){
+                result.add(nums1[i]);
                 i++;
                 j++;
             }
-            else if(num1 < num2){
+            else if(nums1[i] < nums2[j]){
                 i++;
             }
             else{
