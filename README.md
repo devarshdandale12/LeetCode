@@ -16,6 +16,7 @@
 | [0217-contains-duplicate](https://github.com/devarshdandale12/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/devarshdandale12/LeetCode/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/devarshdandale12/LeetCode/tree/master/0704-binary-search) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
@@ -32,6 +33,7 @@
 | [0219-contains-duplicate-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/devarshdandale12/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/devarshdandale12/LeetCode/tree/master/0290-word-pattern) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
@@ -40,6 +42,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/devarshdandale12/LeetCode/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/devarshdandale12/LeetCode/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -76,6 +79,7 @@
 | [0066-plus-one](https://github.com/devarshdandale12/LeetCode/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/devarshdandale12/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/devarshdandale12/LeetCode/tree/master/0171-excel-sheet-column-number) |
+| [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -107,6 +111,7 @@
 | [0217-contains-duplicate](https://github.com/devarshdandale12/LeetCode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/devarshdandale12/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -116,6 +121,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/devarshdandale12/LeetCode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
