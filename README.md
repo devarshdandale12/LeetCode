@@ -42,6 +42,7 @@
 | [0290-word-pattern](https://github.com/devarshdandale12/LeetCode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/devarshdandale12/LeetCode/tree/master/0383-ransom-note) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/devarshdandale12/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
@@ -112,6 +113,7 @@
 | [0290-word-pattern](https://github.com/devarshdandale12/LeetCode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/devarshdandale12/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/devarshdandale12/LeetCode/tree/master/0383-ransom-note) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -149,6 +151,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/devarshdandale12/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/devarshdandale12/LeetCode/tree/master/0383-ransom-note) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/devarshdandale12/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
