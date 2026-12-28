@@ -24,6 +24,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
+| [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,6 +44,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
+| [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 ## Binary Search
 |  |
@@ -52,6 +54,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/devarshdandale12/LeetCode/tree/master/0704-binary-search) |
+| [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
 ## Two Pointers
 |  |
 | ------- |
@@ -66,6 +69,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
+| [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
 ## Linked List
 |  |
 | ------- |
