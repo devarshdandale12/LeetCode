@@ -44,6 +44,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/devarshdandale12/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/devarshdandale12/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
@@ -116,6 +117,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/devarshdandale12/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -134,6 +136,7 @@
 | [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -155,6 +158,7 @@
 | [0229-majority-element-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/devarshdandale12/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/devarshdandale12/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -184,4 +188,12 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
