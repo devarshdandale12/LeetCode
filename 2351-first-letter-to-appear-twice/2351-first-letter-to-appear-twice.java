@@ -1,15 +1,14 @@
 class Solution {
     public char repeatedCharacter(String s) {
 
-        boolean[] seen = new boolean[26];
+        HashSet<Character> set = new HashSet<>();
         for(int i=0; i<s.length(); i++){
             char ch = s.charAt(i);
-            if(seen[ch - 'a']){
+            if(set.contains(ch)){
                 return ch;
             }
-            seen[ch - 'a'] = true;
+            set.add(ch);
         }
         return ' ';
-        
     }
 }
