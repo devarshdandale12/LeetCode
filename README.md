@@ -47,6 +47,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/devarshdandale12/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2351-first-letter-to-appear-twice](https://github.com/devarshdandale12/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 | [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
@@ -119,6 +120,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
+| [2351-first-letter-to-appear-twice](https://github.com/devarshdandale12/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 ## Trie
@@ -147,6 +149,7 @@
 | ------- |
 | [0136-single-number](https://github.com/devarshdandale12/LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/devarshdandale12/LeetCode/tree/master/0268-missing-number) |
+| [2351-first-letter-to-appear-twice](https://github.com/devarshdandale12/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -160,6 +163,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/devarshdandale12/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [2351-first-letter-to-appear-twice](https://github.com/devarshdandale12/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 ## Boyer–Moore Majority Vote Algorithm
