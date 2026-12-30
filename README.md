@@ -29,6 +29,7 @@
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
 | [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
+| [2733-neither-minimum-nor-maximum](https://github.com/devarshdandale12/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
 |  |
 | ------- |
@@ -147,6 +148,7 @@
 | [0414-third-maximum-number](https://github.com/devarshdandale12/LeetCode/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2733-neither-minimum-nor-maximum](https://github.com/devarshdandale12/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
 ## Dynamic Programming
 |  |
 | ------- |
