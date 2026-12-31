@@ -79,6 +79,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devarshdandale12/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
 | [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
@@ -124,6 +125,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/devarshdandale12/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/devarshdandale12/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2351-first-letter-to-appear-twice](https://github.com/devarshdandale12/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
@@ -154,6 +156,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/devarshdandale12/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/devarshdandale12/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/0392-is-subsequence) |
 ## Bit Manipulation
 |  |
 | ------- |
