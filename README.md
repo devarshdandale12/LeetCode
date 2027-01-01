@@ -82,6 +82,7 @@
 | [0392-is-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2540-minimum-common-value](https://github.com/devarshdandale12/LeetCode/tree/master/2540-minimum-common-value) |
 ## Linked List
 |  |
@@ -130,6 +131,7 @@
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2351-first-letter-to-appear-twice](https://github.com/devarshdandale12/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/devarshdandale12/LeetCode/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 ## Trie
 |  |
@@ -195,6 +197,7 @@
 |  |
 | ------- |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Manacher
 |  |
 | ------- |
