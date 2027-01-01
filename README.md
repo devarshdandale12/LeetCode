@@ -25,6 +25,7 @@
 | [0704-binary-search](https://github.com/devarshdandale12/LeetCode/tree/master/0704-binary-search) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/devarshdandale12/LeetCode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/devarshdandale12/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/devarshdandale12/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/devarshdandale12/LeetCode/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/devarshdandale12/LeetCode/tree/master/2460-apply-operations-to-an-array) |
@@ -129,6 +130,7 @@
 | [0392-is-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0844-backspace-string-compare](https://github.com/devarshdandale12/LeetCode/tree/master/0844-backspace-string-compare) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/devarshdandale12/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/devarshdandale12/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2405-optimal-partition-of-string](https://github.com/devarshdandale12/LeetCode/tree/master/2405-optimal-partition-of-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/devarshdandale12/LeetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -152,6 +154,7 @@
 | [0414-third-maximum-number](https://github.com/devarshdandale12/LeetCode/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/devarshdandale12/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/devarshdandale12/LeetCode/tree/master/2733-neither-minimum-nor-maximum) |
 ## Dynamic Programming
 |  |
@@ -170,6 +173,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/devarshdandale12/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/devarshdandale12/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/devarshdandale12/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Counting
 |  |
 | ------- |
@@ -215,6 +219,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/devarshdandale12/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/devarshdandale12/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/devarshdandale12/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -224,4 +229,5 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/devarshdandale12/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [1985-find-the-kth-largest-integer-in-the-array](https://github.com/devarshdandale12/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 <!---LeetCode Topics End-->
